@@ -1,0 +1,121 @@
+[
+  {
+    "id": "virat",
+    "name": "Virat Kohli",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Virat_Kohli_in_PMO_New_Delhi.jpg",
+    "postImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzmPub3i3uIcbTQzCpakcBClgvzktDEAiKft9zNRxXcQ&s=10",
+    "stories": [
+      {
+        "id": "s1",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Virat_Kohli_in_PMO_New_Delhi.jpg"
+      },
+      {
+        "id": "s2",
+        "imageUrl": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=400&h=800&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
+    "id": "srk",
+    "name": "Shah Rukh Khan",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro.jpg",
+    "stories": [
+      {
+        "id": "s3",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro.jpg"
+      }
+    ]
+  },
+  {
+    "id": "deepika",
+    "name": "Deepika Padukone",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Deepika_Padukone_Cannes_2018_%28cropped%29.jpg",
+    "stories": [
+      {
+        "id": "s4",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Deepika_Padukone_Cannes_2018_%28cropped%29.jpg"
+      },
+      {
+        "id": "s5",
+        "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&h=800&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
+    "id": "salman",
+    "name": "Salman Khan",
+    "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhDqjgmRiwazbQYXSMHPcZGoVGWGEAWolQhA&s",
+    "stories": [
+      {
+        "id": "s6",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhDqjgmRiwazbQYXSMHPcZGoVGWGEAWolQhA&s"
+      }
+    ]
+  },
+  {
+    "id": "alia",
+    "name": "Alia Bhatt",
+    "avatar": "data:image/jpeg;base64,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",
+    "stories": [
+      {
+        "id": "s7",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Alia_Bhatt_graces_the_launch_of_the_song_Ghar_More_Pardesiya_from_Kalank_%2801%29_%28cropped%29.jpg"
+      }
+    ]
+  },
+  {
+    "id": "ranveer",
+    "name": "Ranveer Singh",
+    "avatar": "https://ui-avatars.com/api/?name=Ranveer+Singh&background=333&color=fff",
+    "stories": [
+      {
+        "id": "s8",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Virat_Kohli_in_2019.jpg"
+      }
+    ]
+  },
+  {
+    "id": "katrina",
+    "name": "Katrina Kaif",
+    "avatar": "https://ui-avatars.com/api/?name=Katrina+Kaif&background=666&color=fff",
+    "stories": [
+      {
+        "id": "s9",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro.jpg"
+      }
+    ]
+  },
+  {
+    "id": "akshay",
+    "name": "Akshay Kumar",
+    "avatar": "https://ui-avatars.com/api/?name=Akshay+Kumar&background=999&color=fff",
+    "stories": [
+      {
+        "id": "s10",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Deepika_Padukone_Cannes_2018_%28cropped%29.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kareena",
+    "name": "Kareena Kapoor",
+    "avatar": "https://ui-avatars.com/api/?name=Kareena+Kapoor&background=222&color=fff",
+    "stories": [
+      {
+        "id": "s11",
+        "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhDqjgmRiwazbQYXSMHPcZGoVGWGEAWolQhA&s"
+      }
+    ]
+  },
+  {
+    "id": "dhoni",
+    "name": "MS Dhoni",
+    "avatar": "https://ui-avatars.com/api/?name=MS+Dhoni&background=111&color=fff",
+    "stories": [
+      {
+        "id": "s12",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Alia_Bhatt_graces_the_launch_of_the_song_Ghar_More_Pardesiya_from_Kalank_%2801%29_%28cropped%29.jpg"
+      }
+    ]
+  }
+]
